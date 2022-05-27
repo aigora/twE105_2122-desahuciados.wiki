@@ -11,11 +11,11 @@ Una ves ejecutado el Programa te sumerge en un menú, muy bonito por cierto. En 
 El munu esta formado por estructuras, que guardan la información, asignándole a cada laberinto una difente.
 
 Dependiendo de la dificultad escogida tenemos los laberintos: para la dificultad fácil, medio o difícil, tenemos los siguiente laberintos.
-
+ #Laberinto 1
 ![Laberinto 1](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Laberinto%201.png)
-
+ #Laberinto 2
 ![Laberinto 2](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Laberinto%202.png)
-
+ # Laberinto 3
 ![Laberinto 3](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Laberinto%203.png)
  
 
