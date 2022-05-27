@@ -20,10 +20,14 @@ Dependiendo de la dificultad escogida tenemos los laberintos: para la dificultad
 
 ## Funciones
 
- void imprimir_tablero(int matriz[][10],int fila,int columna); 
+ void imprimir_tablero(int matriz[][10],int fila,int columna);  
+
 void partida(int tablero[][10],int coord_x,int coord_y); 
-void puede_mover(int tablero[][10],int *fin,int*coord_x,int*coord_yl); 
+
+void puede_mover(int tablero[][10],int *fin,int*coord_x,int*coord_yl);
+ 
 void refrescar_tablero(int tablero[][10],int coord_x,int coord_y);
+
 void posicion(int tablero[][10],int coord_x,int coord_y);
 
 La primera función es  _void imprimir_tablero(int matriz[][10],int fila,int columna);_ que consiste en una funcion tipo void que nos representa el
