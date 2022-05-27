@@ -8,7 +8,7 @@ Una ves ejecutado el Programa te sumerge en un menú, muy bonito por cierto. En 
 
 ![ Menu ](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Menu.png)
 
-El munu esta formado por estructuras, que guardan la información, asignándole a cada laberinto una difente.
+El menu esta formado por estructuras, que guardan la información, asignándole a cada laberinto una difente.
 
 Dependiendo de la dificultad escogida tenemos los laberintos: para la dificultad fácil, medio o difícil, tenemos los siguiente laberintos.
  
