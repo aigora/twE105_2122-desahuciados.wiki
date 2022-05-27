@@ -67,7 +67,7 @@ Definimos unas estructura para guardar el nombre de cada tablero con su respecti
 ## Ficheros
 Uso de ficheros.txt para guardar y escribir en el fichero DATOSJUGADORES.txt el nombre de cada participante del laberinto y que posteriormente se pueda leer los usuarios previos en una opción del menu.
 
-##Librerias
+## Librerias
 Para seguir un orden y tener el codigo mas claro se han utilizado libreias para los prototipos de las funciones  (tipo.h) y la definición de las funciones(tipo.c) al igual que main (tipo.c).
 
 ## Conclusiones
