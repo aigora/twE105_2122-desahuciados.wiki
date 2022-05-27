@@ -12,12 +12,18 @@ El menu esta formado por estructuras, que guardan la información, asignándole 
 
 Dependiendo de la dificultad escogida tenemos los laberintos: para la dificultad fácil, medio o difícil, tenemos los siguiente laberintos.
 
+![# Laberinto 1](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Laberinto%201.png)
+
+![# Laberinto 2](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Laberinto%202.png)
+ 
+![# Laberinto 3](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Laberinto%203.png)
 
 ## Funciones
-##  void imprimir_tablero(int matriz[][10],int fila,int columna); // Representa el tablero por pantalla
-void partida(int tablero[][10],int coord_x,int coord_y); // Inicia la partida con un bucle hasta que llega al final
-void puede_mover(int tablero[][10],int *fin,int*coord_x,int*coord_yl); //Recoge por teclado donde quiere mover el jugador y si puede mover o ha llegado al final
-void refrescar_tablero(int tablero[][10],int coord_x,int coord_y);// Despues de cada movimiento refresca el tablero .
+
+ void imprimir_tablero(int matriz[][10],int fila,int columna); 
+void partida(int tablero[][10],int coord_x,int coord_y); 
+void puede_mover(int tablero[][10],int *fin,int*coord_x,int*coord_yl); 
+void refrescar_tablero(int tablero[][10],int coord_x,int coord_y);
 void posicion(int tablero[][10],int coord_x,int coord_y);
 
 La primera función es  _void imprimir_tablero(int matriz[][10],int fila,int columna);_ que consiste en una funcion tipo void que nos representa el
@@ -49,11 +55,4 @@ La funcion refrescar_tablero recibe el tablero y coordenadas de x e y y llama a 
 La funcion posicion llama al tablero para que escriba el simbolo correspondiente al jugador.
 void partida(int tablero[][10],int coord_x,int coord_y);
 La funcion partida consiste en un bucle do while que llama a las funciones imprimir_tablero,puede_mover,refrescar_tablero y no acaba hasta que el jugador (posicion) encuentra la salida.
- 
-
-![# Laberinto 1](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Laberinto%201.png)
-
-![# Laberinto 2](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Laberinto%202.png)
- 
-![# Laberinto 3](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Laberinto%203.png)
  
