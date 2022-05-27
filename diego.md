@@ -1,5 +1,5 @@
 #### Funciones
-## void imprimir_tablero(int matriz[][10],int fila,int columna); // Representa el tablero por pantalla
+##  void imprimir_tablero(int matriz[][10],int fila,int columna); // Representa el tablero por pantalla
 void partida(int tablero[][10],int coord_x,int coord_y); // Inicia la partida con un bucle hasta que llega al final
 void puede_mover(int tablero[][10],int *fin,int*coord_x,int*coord_yl); //Recoge por teclado donde quiere mover el jugador y si puede mover o ha llegado al final
 void refrescar_tablero(int tablero[][10],int coord_x,int coord_y);// Despues de cada movimiento refresca el tablero .
@@ -7,6 +7,10 @@ void posicion(int tablero[][10],int coord_x,int coord_y);
 
 La primera función es  _void imprimir_tablero(int matriz[][10],int fila,int columna);_ que consiste en una funcion tipo void que nos representa el
 laberinto por pantalla,introduciendoles una matriz y sus dimensiones.
+Mediante bucles a cada valor respectivo(0,1,2) le atribuye un caracter.
+0--> Zonas por donde no puede ir.
+1--> Camino.
+2--> Posicion del final.
 
 
  
@@ -25,3 +29,9 @@ _w-W_ Arriba
 Comprueba que la posicion sea la del jugador y a esa casilla de la un valor de ' ' y al puntero coord_y le resta uno para el siguiente movimiento. Seguidamente comprueba si donde ha movido es una casilla que no puede estar , le suma uno a coord_y para recuperar la posicion inicial.
 _s-S_ Abajo
 Comprueba que la posicion sea la del jugador y a esa casilla de la un valor de ' ' y al puntero coord_y le suma uno para el siguiente movimiento. Seguidamente comprueba si donde ha movido es una casilla que no puede estar , le resta uno a coord_y para recuperar la posicion inicial.
+
+La funcion refrescar_tablero recibe el tablero y coordenadas de x e y y llama a la funcion posicion.
+La funcion posicion llama al tablero para que escriba el simbolo correspondiente al jugador.
+void partida(int tablero[][10],int coord_x,int coord_y);
+La funcion partida consiste en un bucle do while que llama a las funciones imprimir_tablero,puede_mover,refrescar_tablero y no acaba hasta que el jugador (posicion) encuentra la salida.
+
