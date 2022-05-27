@@ -1,0 +1,27 @@
+#### Funciones
+## void imprimir_tablero(int matriz[][10],int fila,int columna); // Representa el tablero por pantalla
+void partida(int tablero[][10],int coord_x,int coord_y); // Inicia la partida con un bucle hasta que llega al final
+void puede_mover(int tablero[][10],int *fin,int*coord_x,int*coord_yl); //Recoge por teclado donde quiere mover el jugador y si puede mover o ha llegado al final
+void refrescar_tablero(int tablero[][10],int coord_x,int coord_y);// Despues de cada movimiento refresca el tablero .
+void posicion(int tablero[][10],int coord_x,int coord_y);
+
+La primera función es  _void imprimir_tablero(int matriz[][10],int fila,int columna);_ que consiste en una funcion tipo void que nos representa el
+laberinto por pantalla,introduciendoles una matriz y sus dimensiones.
+
+
+ 
+La función puede_mover es de tipo void y recibe como argumentos la matriz tablero, y varios punteros, dos de ellos  indican la posicion
+del jugador (*coord_x y *coord_y) y por último *fin que indica cuando se acaba la partida.No solo indica si puede mover sino que hace los cambios en el tablero para el siguiente movimiento.
+
+Dentro de la función lo primero que hace es comprobar si ha llegado a la salida. Para ello comprueba si el jugador esta en el camino del laberinto(mira si el caracter correspondiente esta asignado a la posicion del jugador,y si la posicion de x+1 e y+1 es 'f' ).
+Si no ha llegado a la salida, recibe por teclado el movimiento(a,w,s,d,A,W,S,D) con un bucle do while.
+Seguidamente en el caso de ;
+_a-A_ Izquierda
+Comprueba que la posicion sea la del jugador y a esa casilla de la un valor de ' ' y al puntero coord_x le resta uno para el siguiente movimiento. Seguidamente comprueba si donde ha movido es una casilla que no puede estar , le suma uno a coord_x para recuperar la posicion inicial.
+
+_d-D_ Derecha
+Comprueba que la posicion sea la del jugador y a esa casilla de la un valor de ' ' y al puntero coord_x le sumo uno para el siguiente movimiento. Seguidamente comprueba si donde ha movido es una casilla que no puede estar , le resto uno a coord_x para recuperar la posicion inicial.
+_w-W_ Arriba
+Comprueba que la posicion sea la del jugador y a esa casilla de la un valor de ' ' y al puntero coord_y le resta uno para el siguiente movimiento. Seguidamente comprueba si donde ha movido es una casilla que no puede estar , le suma uno a coord_y para recuperar la posicion inicial.
+_s-S_ Abajo
+Comprueba que la posicion sea la del jugador y a esa casilla de la un valor de ' ' y al puntero coord_y le suma uno para el siguiente movimiento. Seguidamente comprueba si donde ha movido es una casilla que no puede estar , le resta uno a coord_y para recuperar la posicion inicial.
