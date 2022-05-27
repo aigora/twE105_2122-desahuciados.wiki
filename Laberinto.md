@@ -4,11 +4,11 @@ El proyecto de laberinto, es un juego, realizado en lengua de programación C. R
 
 ## Ejecución
 
-Una ves ejecutado el Programa te sumerge en un menú, muy bonito por cierto. En el cual tienes que introducir el nombre y escoger la dificultad. como se muestra en la imagen.
+Una vez ejecutado el programa te sumerge en un menú. En el cual tienes que introducir el nombre y escoger la dificultad como se muestra en la imagen.
 
 ![ Menu ](https://github.com/aigora/twE105_2122-desahuciados/blob/master/Menu.png)
 
-El menu esta formado por estructuras, que guardan la información, asignándole a cada laberinto una difente.
+El menu está formado por estructuras, que guardan la información, asignándole a cada laberinto una diferente.
 
 Dependiendo de la dificultad escogida tenemos los laberintos: para la dificultad fácil, medio o difícil, tenemos los siguiente laberintos.
 
